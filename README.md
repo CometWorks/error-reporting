@@ -29,7 +29,7 @@ The server plugin runs wherever Magnetar runs: on Windows, on Linux, and with th
 launchers under Proton or Wine, which Magnetar reports as platform `Proton`. There it needs
 a real runtime in the prefix, .NET 10 for MagnetarInterim or .NET Framework 4.8 for
 MagnetarLegacy. On Wine Mono the plugin does not compile (CS1705, System.Text.Json against
-Mono's System.Memory), and MagnetarLegacy refuses to start on Mono. The MagnetarHub entry
+Mono's System.Memory), and MagnetarLegacy refuses to start on Mono. The Magnetar Hub entry
 lists `<Runtimes>CLR,CoreCLR</Runtimes>` and `<Platforms>Windows,Linux,Proton</Platforms>`,
 as `ErrorReportingServer.xml` does.
 
